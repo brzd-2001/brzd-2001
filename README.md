@@ -1,55 +1,40 @@
 # Hi, I'm Baptiste 👋
 
-🎓 Graduate from Centrale Nantes with a specialization in digital technologies applied to life sciences
+**Engineer (Centrale Nantes) · Bioinformatics & data science for health · Paris**
 
-🧬 I am interested in bioinformatics, data science, machine learning and image analysis for biology
+I turn biological and health data into tools and decisions people can use: analysis pipelines, statistical models and the product work around them.
 
-💼 I have gained experience through two internships (5 and 6 months) both in a research lab (bioinformatics in a genomics team) and in a start-up, where I worked as an image analysis engineer on cardiac organoids.
-
-🚀 Currently looking for opportunities in data, development or technical product roles in healthcare or biotech
+- 🎓 Centrale Nantes engineering degree, digital technologies for life sciences, plus one year of bioinformatics at Freie Universität Berlin
+- 🧬 Research internship in genomics (CNAM, computing cluster, SAMtools / GATK) and an end-of-studies internship at a biotech start-up (4DCell, cardiac organoids)
+- 🧩 Product experience at a tech scale-up: gathering needs from users, writing specs, working between business and engineering teams
+- 🚀 **Looking for:** data / AI roles in health or biotech, consulting in health and digital transformation, technical product roles, in the Paris area
 
 ---
 
-## 🔬 Featured Projects
+## 🔬 Featured projects
 
-### 💊 Statistics for Small Sample Sizes
+| Project | What it shows | Stack |
+|---|---|---|
+| [**Bacterial genome pipeline**](https://github.com/vmeomeo/FUB_SequenceAnalysis_25SoSe/tree/main/exam) | Modular Snakemake workflow for 20–100 bacterial isolates: hybrid short/long-read assembly, annotation, pangenome, phylogeny, optional MLST / resistome / plasmid modules, Excel + HTML reports | Snakemake, Conda, YAML config |
+| [**Statistics for small samples**](./stats-small-samples) | Study design and analysis when n is small: choosing endpoints, parametric vs rank-based tests (Wilcoxon, Brunner-Munzel, Kruskal-Wallis), mixed-effects models | R (WRS2, multcomp, ggplot2) |
+| [**RNA structurome**](./rna-structurome) | Literature review and presentations on RNA structure probing (SHAPE, DMS-seq) and folding algorithms (Nussinov, Zuker, nearest-neighbour model) | Research papers, slides |
+| **Organoid image-analysis pipeline** *(4DCell, code private)* | Merged four separate Python scripts analysing organoid videos into one pipeline, launched in one click by biologists, with checks that results matched before and after | Python, image analysis |
 
-* Parametric tests (t-test, ANOVA)
-* Nonparametric tests (rank based methods such as Wilcoxon rank-sum, Wilcoxon-Mann-Whitney, Brunner-Munzel and Kruskal-Wallis)
-* Mixed-effects models: accounting for both fixed and random effects in structured data
-* Implementation: analyses performed in R with appropriate statistical libraries
-
-### 🧬 RNA structurome
-
-* Chomsky grammar theory
-* Nearest-Neighbour Model
-* Zuker algorithm
-* Experimental methods (SHAPE-seq, DMS-seq)
-* Research papers presentations
-
-### 🧪 Genome Assembly Pipeline (Snakemake)
-
-* End-to-end workflow with command-line bioinformatics software: fastp → SPAdes → QUAST → phylogeny
-* Additionally: contamination filtering, polishing, normalization
-* Automated and reproducible virology lab pipeline
+<!-- Add the new projects here once they are online -->
 
 ---
 
 ## 🛠 Skills
 
-**Programming:** Python, R
-
-**Data Science:** scikit-learn, pandas, visualization
-
-**Bioinformatics:** RNA structurome, genome assembly, Snakemake
-
-**Tools:** Git, Linux
+- **Languages:** Python · R · MATLAB · Bash
+- **Data & ML:** pandas · scikit-learn · PyTorch · statistical modelling (frequentist & Bayesian)
+- **Bioinformatics:** Snakemake · SAMtools · GATK · genome assembly · RNA structure · HPC cluster
+- **Maths:** ODEs and dynamical systems · probability · optimisation
+- **Tools:** Git · Linux · Conda · Power BI
+- **Languages spoken:** French (Native) · English (C1) · German (C1)
 
 ---
 
 ## 📫 Contact
 
-* LinkedIn: www.linkedin.com/in/baptiste-roizard-0b3b81266
-* Email: b.roizard@gmail.com
-
----
+[LinkedIn](https://www.linkedin.com/in/baptiste-roizard-0b3b81266) · b.roizard@gmail.com
